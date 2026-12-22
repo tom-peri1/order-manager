@@ -2,7 +2,7 @@
 
 A command-line app in Python for managing customer orders: add orders, update their status, cancel them, and view them sorted or filtered.
 
-I wrote it as a study exercise for practicing decorators and `lambda`, working from a reference solution I studied with an AI tutor.
+I wrote it as a study exercise for practicing decorators and `lambda`.
 
 ## Features
 
